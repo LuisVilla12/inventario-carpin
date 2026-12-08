@@ -58,7 +58,7 @@
                                 <span class="text-red-500 text-sm">{{ $message }}</span>
                             @enderror
                         </div>
-                        <div class="mb-1">
+                        {{-- <div class="mb-1">
                             <label for="usuario"
                                 class="block text-sm font-medium text-gray-700 dark:text-gray-300">Nombre de usuario:</label>
                             <input type="text" name="usuario" id="usuario"
@@ -68,8 +68,8 @@
                             @error('usuario')
                                 <span class="text-red-500 text-sm">{{ $message }}</span>
                             @enderror
-                        </div>
-                        <div class="mb-1">
+                        </div> --}}
+                        {{-- <div class="mb-1">
                             <label for="usuario_contrasena"
                                 class="block text-sm font-medium text-gray-700 dark:text-gray-300">Contraseña de usuario:</label>
                             <input type="text" name="usuario_contrasena" id="usuario_contrasena"
@@ -79,8 +79,8 @@
                             @error('usuario_contrasena')
                                 <span class="text-red-500 text-sm">{{ $message }}</span>
                             @enderror
-                        </div>
-                         <div class="mb-1">
+                        </div> --}}
+                        {{-- <div class="mb-1">
                             <label for="usuarioEK"
                                 class="block text-sm font-medium text-gray-700 dark:text-gray-300">Usuario enkontrol:</label>
                             <input type="text" name="usuarioEK" id="usuarioEK"
@@ -90,8 +90,8 @@
                             @error('usuarioEK')
                                 <span class="text-red-500 text-sm">{{ $message }}</span>
                             @enderror
-                        </div>
-                        <div class="mb-1">
+                        </div> --}}
+                        {{-- <div class="mb-1">
                             <label for="tipo"
                                 class="block text-sm font-medium text-gray-700 dark:text-gray-300">Tipo:</label>
                             <select name="tipo" id="tipo"
@@ -102,7 +102,7 @@
                             @error('tipo')
                                 <span class="text-red-500 text-sm">{{ $message }}</span>
                             @enderror
-                        </div>
+                        </div> --}}
                         <div class="mb-1">
                             <label for="direccion"
                                 class="block text-sm font-medium text-gray-700 dark:text-gray-300">Dirección:</label>

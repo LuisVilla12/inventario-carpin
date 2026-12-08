@@ -69,7 +69,7 @@ class AsignacionController extends Controller
     public function update(Request $request, Asignacion $asignacion)
     {
         $asignacion->update($request->only(['estado']));
-        return redirect()->route('asignaciones.show', $asignacion->id)->with('success','Actualizado');
+        return redirect()->route('asignaciones.show', $asignacion->id)->with('success','Asignación actualizada correctamente');
     }
 
     /**

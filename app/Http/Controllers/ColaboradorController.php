@@ -56,9 +56,6 @@ return view("colaborador.index", compact(
             'nombre' => 'required|string|max:100',
             'puesto' => 'required|string|max:100',
             'telefono' => 'required|string|max:10',
-            'tipo' => 'required|string|max:15',
-            'usuario' => 'required|string|max:30',
-            'usuario_contrasena' => 'required|string|max:30',
             'correo_electronico' => 'required|string|max:100',
         ]);
         Colaborador::create($request->all());
@@ -92,9 +89,6 @@ return view("colaborador.index", compact(
             'nombre' => 'required|string|max:100',
             'puesto' => 'required|string|max:100',
             'telefono' => 'required|string|max:10',
-            'tipo' => 'required|string|max:15',
-            'usuario' => 'required|string|max:30',
-            'usuario_contrasena' => 'required|string|max:30',
             'correo_electronico' => 'required|string|max:100',
         ]);
         $colaborador->update($request->all());

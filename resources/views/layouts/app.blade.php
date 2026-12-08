@@ -17,6 +17,21 @@
         @stack('styles')
     </head>
     <body class="font-sans antialiased">
+         <script type="module">
+        @if (session('success'))
+            notyf.success("{{ session('success') }}");
+        @endif
+
+        @if (session('error'))
+            notyf.error("{{ session('error') }}");
+        @endif
+
+        @if ($errors->any())
+            @foreach ($errors->all() as $error)
+                notyf.error("{{ $error }}");
+            @endforeach
+        @endif
+    </script>
         <div class="min-h-screen bg-gray-100 dark:bg-gray-900">
             @include('layouts.navigation')
 
@@ -33,6 +48,8 @@
             <main>
                 {{ $slot }}
             </main>
+
+
         </div>
         @stack('scripts')
     </body>
